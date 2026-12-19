@@ -1,0 +1,3 @@
+# IPs/CIDRs to ignore (e.g. office NAT, monitoring host). One per line.
+192.0.2.10
+# 198.51.100.0/24   <- example CIDR (commented out)

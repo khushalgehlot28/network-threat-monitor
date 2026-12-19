@@ -1,0 +1,38 @@
+# Fictional sample log. IPs are from RFC 5737 documentation ranges (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24).
+# Format: <ISO8601-UTC> <ip> <EVENT> user=.. port=.. path=.. status=..
+2026-01-05T09:02:11Z 192.0.2.10 AUTH_SUCCESS user=priya port=443 path=/login status=200
+2026-01-05T09:05:40Z 192.0.2.10 HTTP user=priya port=443 path=/dashboard status=200
+2026-01-05T09:11:03Z 192.0.2.11 AUTH_FAIL user=rahul port=443 path=/login status=401
+2026-01-05T09:11:35Z 192.0.2.11 AUTH_SUCCESS user=rahul port=443 path=/login status=200
+2026-01-05T10:20:00Z 192.0.2.12 HTTP user=meera port=443 path=/reports status=200
+2026-01-05T10:21:00Z 192.0.2.12 HTTP user=meera port=443 path=/old-page status=404
+2026-01-05T11:00:00Z 203.0.113.66 AUTH_FAIL user=root port=22 path=/login status=401
+2026-01-05T11:00:30Z 203.0.113.66 AUTH_FAIL user=admin port=22 path=/login status=401
+2026-01-05T11:01:00Z 203.0.113.66 AUTH_FAIL user=root port=22 path=/login status=401
+2026-01-05T11:01:30Z 203.0.113.66 AUTH_FAIL user=admin port=22 path=/login status=401
+2026-01-05T11:02:00Z 203.0.113.66 AUTH_FAIL user=root port=22 path=/login status=401
+2026-01-05T11:02:30Z 203.0.113.66 AUTH_FAIL user=admin port=22 path=/login status=401
+2026-01-05T11:03:00Z 203.0.113.66 AUTH_FAIL user=root port=22 path=/login status=401
+2026-01-05T11:03:30Z 203.0.113.66 AUTH_FAIL user=admin port=22 path=/login status=401
+2026-01-05T11:04:00Z 203.0.113.66 AUTH_FAIL user=root port=22 path=/login status=401
+2026-01-05T12:00:00Z 198.51.100.23 PORT_CONNECT port=21
+2026-01-05T12:00:15Z 198.51.100.23 PORT_CONNECT port=22
+2026-01-05T12:00:30Z 198.51.100.23 PORT_CONNECT port=23
+2026-01-05T12:00:45Z 198.51.100.23 PORT_CONNECT port=25
+2026-01-05T12:01:00Z 198.51.100.23 PORT_CONNECT port=53
+2026-01-05T12:01:15Z 198.51.100.23 PORT_CONNECT port=80
+2026-01-05T12:01:30Z 198.51.100.23 PORT_CONNECT port=110
+2026-01-05T12:01:45Z 198.51.100.23 PORT_CONNECT port=143
+2026-01-05T12:02:00Z 198.51.100.23 PORT_CONNECT port=443
+2026-01-05T12:02:15Z 198.51.100.23 PORT_CONNECT port=3306
+2026-01-05T13:00:10Z 203.0.113.99 HTTP port=443 path=/.env status=404
+2026-01-05T13:01:10Z 203.0.113.99 HTTP port=443 path=/wp-admin status=404
+2026-01-05T13:02:10Z 203.0.113.99 HTTP port=443 path=/phpmyadmin status=404
+2026-01-05T13:03:10Z 203.0.113.99 HTTP port=443 path=/.git/config status=404
+2026-01-05T13:04:10Z 203.0.113.99 HTTP port=443 path=/backup.zip status=404
+2026-01-05T13:05:10Z 203.0.113.99 HTTP port=443 path=/admin status=404
+2026-01-05T13:06:10Z 203.0.113.99 HTTP port=443 path=/config.php status=404
+2026-01-05T13:07:10Z 203.0.113.99 HTTP port=443 path=/shell status=404
+2026-01-06T02:14:00Z 198.51.100.77 AUTH_SUCCESS user=priya port=443 path=/login status=200
+this is not a log line
+2026-13-99T99:99:99Z 999.1.1.1 AUTH_FAIL user=x port=99999
