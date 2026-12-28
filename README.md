@@ -1,5 +1,11 @@
 # Network Threat Monitor
 
+*Defensive, read-only log analysis in pure Python — rule-based detectors on fictional sample logs; makes no network connections*
+
+**Live demo:** https://network-threat-monitor-khushalkggehlot-8720.vercel.app/ · **Tests:** 16 passing
+
+![Homepage](https://image.thum.io/get/width/1200/crop/800/noanimate/https://network-threat-monitor-khushalkggehlot-8720.vercel.app/)
+
 A **defensive** log-analysis tool in pure Python (standard library only). It
 parses authentication/access logs you already have, detects suspicious
 patterns, scores their severity, and produces a CLI summary plus an optional
